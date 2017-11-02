@@ -1,4 +1,5 @@
-Project Description
+**Project Description**
+
 This project is a simple UI around BullZip MergePDF command line tool to merge multiple PDF documents into one.
 
 For this tool to work you must have BullZip PDF Printer installed on your computer. Download is available at http://www.bullzip.com/products/pdf/info.php.
